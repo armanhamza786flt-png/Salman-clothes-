@@ -1,1 +1,49 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Salman Clothes - Luxury Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Salman Clothes</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Collection</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Luxury Fashion For Modern Style</h2>
+    <p>Premium quality clothes designed for elegance and confidence.</p>
+    <button onclick="showMessage()">Shop Now</button>
+</section>
+
+<section class="products">
+    <div class="card">
+        <h3>Premium Suits</h3>
+        <p>Elegant designs with luxury fabric.</p>
+    </div>
+
+    <div class="card">
+        <h3>Classic Wear</h3>
+        <p>Modern style with perfect comfort.</p>
+    </div>
+
+    <div class="card">
+        <h3>Exclusive Collection</h3>
+        <p>Fashion that defines your personality.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Salman Clothes | Luxury & Premium Fashion</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
